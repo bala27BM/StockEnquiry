@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StockEnquiry.API/StockEnquiry.API.csproj" />
+  <Project Path="StockEnquiry.Tests/StockEnquiry.Tests.csproj" />
+</Solution>
