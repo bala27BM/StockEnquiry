@@ -1,6 +1,7 @@
 
 using Microsoft.EntityFrameworkCore;
 using StockEnquiry.API.Data;
+// STOCK-101: Starting stock validation bug-fix work.
 
 var builder = WebApplication.CreateBuilder(args);
 
